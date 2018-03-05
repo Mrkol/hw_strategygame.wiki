@@ -1,4 +1,4 @@
-### Event system
+# The event system
 TODO: think.
 
 A global event bus would probably be a good choice. Events will be registered through different registries, each for its' own purpose. Each event handler can have a different flavor: pre and post. A pre handler can cancel the event it handles, e.g. a a pre-handler for an attack event would be able to cancel it, whilst a post-handler would only be able to react to it. They will probably be stored separately in the bus for ease of access. Each game tick all events in the bus will be handled in a yet to be determined order, which in turn would create new events to be handled, e.g. a per-cycle event that should be run each game will be specifically run by the main loop before handling the bus.
