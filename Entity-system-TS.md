@@ -4,7 +4,7 @@ Entity is a general term for a unit, a building, a decoration, etc. An "entity" 
 
 
 ## Technical details
-### Components
+### Component
 * CoordinateComponent (position on the map)
 * ScaleComponent (enables standardized stretching and scaling)
 * OrientationComponent (enables rotation)
@@ -17,3 +17,14 @@ Entity is a general term for a unit, a building, a decoration, etc. An "entity" 
 * LevelingComponent (enables an entity to receive experience)
 * AbilitiesComponent (enables any kind of control of this entity)
 * AIComponent (allows the unit to pathfind and autoattack)
+
+A component has to be able to produce instances. Some events will probably be dealt with by these classes.
+
+### Component instance
+A small structure with the bare minimum of data needed.
+
+### Entity type
+Has to be able to produce instances. Will probably handle some global things like events for this type of unit or something. For convenience there should be an EntityTypeRegistry.
+
+### Entity instance
+Probably just a vector of pointers, a global mapping of a component type to an id will probably be stored somewhere (ComponentRegistry?).
