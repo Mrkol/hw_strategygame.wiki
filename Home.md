@@ -8,4 +8,6 @@ Irlicht? Horde 3d? Ogre 3d?
 
 Something for easy serialization. Protobuf? Protobuf!
 
-GUI?
+gRPC looks tasty for networking.
+
+GUI? Something lightweight and easily modifiable.
