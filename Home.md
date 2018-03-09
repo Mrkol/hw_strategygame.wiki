@@ -2,12 +2,6 @@
 
 This is going to be a strategy game. Probably. No details yet.
 
-TODO: think about what libs to use.
-
-Irlicht? Horde 3d? Ogre 3d?
-
-Something for easy serialization. Protobuf? Protobuf!
-
-gRPC looks tasty for networking. Ice? RakNet?
+Plan for the technology stack: irrlicht for rendering, protobuf for data storage and transfer, RakNet for networking.
 
 GUI? Something lightweight and easily modifiable.
