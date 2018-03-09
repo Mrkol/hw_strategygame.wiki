@@ -1,0 +1,1 @@
+Generally follow the google code style:
