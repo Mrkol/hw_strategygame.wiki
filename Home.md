@@ -34,4 +34,4 @@ This event happened.
     MatchManager creates required EntityInstance whith related EntityType. It returns unregistred object. 
     Then MatchManager set coords/team etc. 
     MatchManager activate and register this instance, so it now playable.
-###Unit created
+### Unit created
