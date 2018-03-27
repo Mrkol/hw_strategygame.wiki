@@ -13,13 +13,14 @@ Sample class:
 ```
 class MyClass : public Parent
 {
-	T1 myPrivateMember_;
-
 public:
 	T2 MyPublicMember(T3 myArgument)
 	{
 		int localVariable = 0;
 		return T2();
 	}
+
+private:
+	T1 myPrivateMember_;
 }
 ```
